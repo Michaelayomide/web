@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="greensend-title greensend-desc">
+  <title id="greensend-title">GreenSend project preview</title>
+  <desc id="greensend-desc">An abstract leaf and circular arrow representing sustainable delivery.</desc>
+  <rect width="960" height="540" fill="#ffffff"/>
+  <path d="M160 400 C300 220 560 180 820 260 C680 380 420 430 160 400 Z" fill="none" stroke="#000000" stroke-width="5"/>
+  <path d="M220 380 C400 300 600 270 790 280" fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+  <path d="M760 210 a90 90 0 1 1 -90 90" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+  <path d="M760 210 l-28 8 8 28" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
